@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+.zh_cn_title_state.json

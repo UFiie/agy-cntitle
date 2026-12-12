@@ -1,0 +1,11 @@
+{
+  "agy-cntitle-session-start": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "agy-node scripts/session_start.mjs || node scripts/session_start.mjs || py -3 scripts/session_start.py || python3 scripts/session_start.py || python scripts/session_start.py",
+        "timeout": 10
+      }
+    ]
+  }
+}
